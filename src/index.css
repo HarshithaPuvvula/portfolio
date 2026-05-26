@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.skill {
+  @apply bg-slate-100 text-slate-700 px-5 py-3 rounded-xl font-medium;
+}
